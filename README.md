@@ -60,41 +60,4 @@ Revenue: subscriptions, loan fees, brokerage commissions
 B2B
 Partners: fintechs, NBFCs, brokers, neobanks
 Revenue: API licensing, SaaS, revenue share
-🔄 How It Works (Flow Summary)
-User logs in → Dashboard loads credit score, balance, insights
-User selects Stocks or Loans
-AI agents guide the user step-by-step
-APIs handle balance updates, validations, loans, and trades
-AURA generates monthly reports automatically
-📦 Installation & Setup
-git clone <repo-link>
-cd finance-ai-app
-npm install
-npm start
-Configure environment variables:
-GOOGLE_OAUTH_CLIENT_ID
-BROKER_API_KEY
-N8N_WEBHOOK_URL
-DATABASE_URL
-🧪 Testing
-Unit tests for agents
-API testing using Postman
-Workflow testing in n8n sandbox
-📜 License
-Open-source for educational and hackathon usage.
-👥 Team
-AI Workflow Developer
-Frontend Developer
-Backend/API Engineer
-UI/UX Designer
-If you want, I can also generate:
-✅ PROJECT REPORT (PDF)
-✅ PITCH DECK
-✅ DEMO SCRIPT
-Just tell me!
 
-
-
-
-
-ChatGPT can make mistakes. Check important info. See Cookie Preferences.
