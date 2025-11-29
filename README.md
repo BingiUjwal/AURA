@@ -1,5 +1,5 @@
 # AURA
-
+link: https://aura-bd24c861.base44.app
 AURA is a Smart Personal Finance Super-App that unifies payments, stock investing, and digital loans inside a single AI-driven interface. The system uses a multi-agent architecture with automated workflows built through n8n, providing real-time balance updates, stock recommendations, loan verification, underwriting, and monthly financial reports.
 🚀 Key Features
 1. Secure Authentication
